@@ -1,0 +1,11 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /thank-you
+Disallow: /job-application
+
+# Host
+Host: https://cliftontreeservice.com
+
+# Sitemaps
+Sitemap: https://cliftontreeservice.com/sitemap.xml
